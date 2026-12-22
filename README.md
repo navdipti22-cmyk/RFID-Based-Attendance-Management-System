@@ -127,4 +127,13 @@ Each LED is connected through a current-limiting resistor.
 9. Scan an authorized RFID card to record attendance.
 10. Verify the attendance record in Google Sheets.
 
-**Note:** Never upload your actual Wi-Fi password or private credentials to GitHub.
+
+
+
+
+## Future Scope
+
+- Integrate a fingerprint scanner to verify student identity before marking attendance.
+- Explore facial recognition as a contactless alternative to RFID cards.
+- Add a web dashboard to view attendance history and generate reports.
+- Enable offline attendance recording with automatic synchronization when Wi-Fi is restored.
