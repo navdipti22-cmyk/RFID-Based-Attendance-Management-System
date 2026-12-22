@@ -103,3 +103,28 @@ Each LED is connected through a current-limiting resistor.
 - All components share a common ground.
 
 **Note:** The RC522 must be powered at 3.3V. Check the LCD's I2C voltage compatibility before connecting it to the ESP32.
+
+
+## Installation and Setup
+
+### Software Requirements
+- Arduino IDE
+- ESP32 Board Package
+- MFRC522 Library
+- LiquidCrystal_I2C Library
+- Google Sheets
+
+### Setup Instructions
+
+1. Clone or download this GitHub repository.
+2. Open the `attendance_system.ino` file in Arduino IDE.
+3. Install the required ESP32 board package and libraries.
+4. Connect the hardware according to the circuit diagram.
+5. Enter your Wi-Fi SSID and password in the source code.
+6. Configure the Google Sheets integration.
+7. Select the appropriate ESP32 board and COM port.
+8. Upload the code to the ESP32.
+9. Scan an authorized RFID card to record attendance.
+10. Verify the attendance record in Google Sheets.
+
+**Note:** Never upload your actual Wi-Fi password or private credentials to GitHub.
