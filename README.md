@@ -41,3 +41,22 @@ Developed an RFID-based attendance system integrating embedded hardware, wireles
 
 ### Project Contributors
 Developed collaboratively as a team project. Individual contributions should be acknowledged.
+## Project Images
+
+### 1. System Block Diagram
+![System Block Diagram](src/images/rfid-system-diagram.png.png)
+
+### 2. Circuit Diagram
+![Circuit Diagram](src/images/circuit-diagram.png.png)
+
+### 3. Hardware Setup
+![Hardware Setup](src/images/project-setup.jpg)
+
+### 4. Attendance Confirmation
+![Attendance Confirmation](src/images/attendance-present.webp.jpeg)
+
+### 5. Attendance Log
+![Attendance Log](src/images/attendance-log.webp.png)
+
+### 6. Daily Attendance Report
+![Daily Attendance Report](src/images/daily-report.webp%20%282%29.png)
