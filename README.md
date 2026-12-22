@@ -60,3 +60,46 @@ Developed collaboratively as a team project. Individual contributions should be 
 
 ### 6. Daily Attendance Report
 ![Daily Attendance Report](src/images/daily-report.webp%20%282%29.png)
+
+## Hardware Connections
+
+### 1. ESP32 and RFID RC522 Module
+
+| RC522 Pin | ESP32 Pin |
+|-----------|-----------|
+| SDA (SS)  | GPIO 5    |
+| SCK       | GPIO 18   |
+| MOSI      | GPIO 23   |
+| MISO      | GPIO 19   |
+| RST       | GPIO 4    |
+| 3.3V      | 3.3V      |
+| GND       | GND       |
+| IRQ       | Not Connected |
+
+### 2. ESP32 and 16x2 I2C LCD
+
+| LCD Pin | ESP32 Pin |
+|---------|-----------|
+| VCC     | VIN (5V)  |
+| GND     | GND       |
+| SDA     | GPIO 21   |
+| SCL     | GPIO 22   |
+
+### 3. LED Connections
+
+| Component | ESP32 Pin |
+|-----------|-----------|
+| Green LED | GPIO 25   |
+| Red LED   | GPIO 26   |
+| LED Cathodes | GND   |
+
+Each LED is connected through a current-limiting resistor.
+
+### 4. Power Supply
+
+- The ESP32 is powered through a laptop's USB port.
+- The RFID RC522 module operates at 3.3V.
+- The LCD is powered through the ESP32 VIN pin.
+- All components share a common ground.
+
+**Note:** The RC522 must be powered at 3.3V. Check the LCD's I2C voltage compatibility before connecting it to the ESP32.
